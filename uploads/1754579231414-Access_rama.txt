@@ -1,0 +1,14 @@
+
+Evaluation en Microsoft Access
+
+on considère la d'une base de données "bibliothèque" composée de 5 tables suivantes:
+Ouvrage(num_ouvrage, éditeur, titre, premier_auteur)
+EXEMPLAIRE(num_exemplaire, date_acquisition, prix, num_ouvrage).
+ABONNE(num_abonné, nom_abonné, date_abonnement, état_abonnée).
+DEMANDE_EMPRUNT(num_demande, date_demande, num_ouvrage, état_demande).
+EMPRUNT(num_emprunt, date_emprunt, num_demande, num_ouvrage, num_exemplaire).
+TAF:
+1- Etablir les relations avec intégrité référentielle:
+2- Créer un formulaire pour chaque table de la base de donnée:
+3- Créer un bouton lié à une macro qui affiche "Bienvenue à l'université de labé":
+4- Créer une fenêtre de connexion:
